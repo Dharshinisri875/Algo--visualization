@@ -18,6 +18,7 @@ import GraphsDetails from './pages/topics/GraphsDetails';
 import HTMLDetails from './pages/topics/HTMLDetails';
 import CSSDetails from './pages/topics/CSSDetails';
 import JSDetails from './pages/topics/JSDetails';
+import NotFound from './pages/NotFound';
 
 function App() {
   return (
@@ -46,6 +47,7 @@ function App() {
         {/* Playgrounds */}
         <Route path="/playground/web" element={<PlaygroundWeb />} />
         <Route path="/playground/dsa" element={<PlaygroundDSA />} />
+        <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
   );
